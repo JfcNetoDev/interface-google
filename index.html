@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google</title>
+    <link rel="stylesheet" href="assets/css/import.css" />
+  </head>
+  <body>
+    <div class="header__area">
+      <div class="header__area-two">
+        <a href="#">Gmail</a>
+        <a href="#">Imagens</a>
+        <a href="#">
+          <div class="grid-icon">
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+          </div>
+        </a>
+        <a href="#" class="header__logo">
+          <img src="" alt="logo" />
+        </a>
+      </div>
+    </div>
+    <div class="main__google">
+      <div class="main__google-logo">
+        <img
+          src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
+          alt="Google"
+        />
+      </div>
+
+      <div class="search-wrapper">
+        <div class="main__google-search">
+          <button id="addShortcut" class="main__search shortcut">+</button>
+
+          <textarea
+            id="textareaSearchInput"
+            completed
+            class="main__search textarea"
+            placeholder="Pergunte ao Google"
+            rows="1"
+          ></textarea>
+
+          <button id="voiceSearchButton" class="main__search voice">
+            <img src="assets/img/voice.png" alt="Icon Voice" />
+          </button>
+
+          <button id="lensSearchButton" class="main__search lens">
+            <img src="assets/img/lens.png" alt="Icon Lens" />
+          </button>
+
+          <button id="iaSearchButton" class="main__search ia">Modo IA</button>
+        </div>
+      </div>
+
+      <div class="overlay-bar"></div>
+
+      <div class="main__google-suggestions">
+        <button id="iaSuggestionModo" class="suggestion-modo">
+          <div class="suggestion-text">
+            <div class="suggestion-title">Faça mais com modo IA</div>
+            <div class="suggestion-desc">Crie, resume, planeje.</div>
+          </div>
+        </button>
+
+        <button id="iaSuggestionCreate" class="suggestion-create">
+          <div class="suggestion-text">
+            <div class="suggestion-title">Criar imagens</div>
+            <div class="suggestion-desc">Recrie, edite, ilustre.</div>
+          </div>
+        </button>
+      </div>
+      <div class="main__google-shortcuts">
+        <button id="shortcutsCreateButton" class="shortcuts__create">
+          <div class="shortcuts-icon">+</div>
+          <div class="shortcuts-text">Criar Atalho</div>
+        </button>
+        <div class="create__shortcuts">
+          <div class="create__shortcuts-bg">
+            <div class="shortcuts__title">Criar atalho</div>
+            <div class="shortcuts__input">
+              <label for="shortcutsNameInput">Nome</label>
+              <div class="shortcuts__campo">
+                <input
+                  id="shortcutsNameInput"
+                  class="shortcuts__input-name"
+                  type="text"
+                />
+                <div class="shortcuts__input-bar"></div>
+              </div>
+              <label for="shortcutsUrlInput">URL</label>
+              <div class="shortcuts__campo">
+                <input
+                  id="shortcutsUrlInput"
+                  class="shortcuts__input-url"
+                  type="text"
+                />
+                <div class="shortcuts__input-bar"></div>
+              </div>
+            </div>
+            <div class="shortcuts__button">
+              <button
+                id="shortcutsCancelButton"
+                class="shortcuts__button-cancel"
+              >
+                cancelar
+              </button>
+              <button
+                id="shortcutsCompletedButton"
+                class="shortcuts__button-completed"
+              >
+                concluído
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="overlay-shortcuts"></div>
+
+      <div class="footer__google-personalize">
+        <button id="personalizeButton" class="personalize__button">
+          <div class="personalize-icon"></div>
+          <div class="personalize-text">Personalizar o Chrome</div>
+        </button>
+      </div>
+    </div>
+  </body>
+  <script src="assets/JS/scrollheight.js"></script>
+  <script src="assets/JS/shortcuts.js"></script>
+</html>
