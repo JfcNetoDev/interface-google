@@ -1,0 +1,134 @@
+.main__google {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.main__google-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 100px 0px 30px 0px;
+}
+.main__google-logo img {
+  width: 272px;
+  height: 92px;
+}
+
+
+/* barra crescer por cima do conteúdo em vez de empurrar, ela precisa sair do fluxo. */
+.search-wrapper{
+  position: relative;
+  height: 150px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.main__google-search {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding: 5px 5px;
+  margin: 20px;
+
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  background-color: #ffffff;
+}
+
+.main__search{
+    cursor: pointer;
+    transition: background-color 0.4s ease;
+}
+.main__search.voice:hover,
+.main__search.lens:hover,
+.main__search.shortcut:hover {
+  background-color: #f5f5f5;
+  border-radius: 50%;
+}
+
+.main__search.voice,
+.main__search.lens,
+.main__search.shortcut {
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.main__search.voice {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: none;
+  border: none;
+}
+.main__search.voice img {
+  width: 20px;
+  height: auto;
+}
+
+.main__search.lens {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: none;
+  border: none;
+}
+.main__search.lens img {
+  width: 20px;
+  height: auto;
+}
+.main__search.shortcut {
+  background: none;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  align-self: flex-end;
+
+  font-size: 20px;
+}
+.main__search.ia {
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 24px;
+  align-self: flex-start;
+  padding: 12px 10px;
+}
+.main__search.textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  cursor: text;
+  background-color: transparent;
+
+  /* limitar altura */
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#textareaSearchInput::-webkit-scrollbar{
+  width: 8px;
+}
+#textareaSearchInput::-webkit-scrollbar-thumb{
+  background-color: #bdbdbd;
+  border-radius: 4px;
+}
+#textareaSearchInput::-webkit-scrollbar-button{
+  display: none;
+}
+
+.main__search.textarea:focus ~ .main__search.lens,
+.main__search.textarea:focus ~ .main__search.voice{
+  display: none;
+}
